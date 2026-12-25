@@ -26,16 +26,22 @@ to these public weather services, the same way a web browser would:
   outside the US (including where you are, when you're abroad), and past weather for a trip's
   "typical" weather
 - Google (through Android's geocoder): place search, ZIP codes, and town names abroad
-- Windy.com and the Illinois Department of Transportation: public webcams near the place shown
+- Windy.com and the Illinois Department of Transportation: public webcams near the place shown,
+  or near the middle of the map when its Webcams layer is on
   (the camera lists from MoDOT, Florida 511, Wisconsin 511, the 511 sites of New York, Minnesota,
-  Iowa, Indiana, Nebraska, Kansas, Colorado, Utah, Idaho, Montana and San Diego, and the National
-  Park Service are each fetched
+  Iowa, Indiana, Nebraska, Kansas, Colorado, Utah, Idaho, Montana, Georgia, Pennsylvania, Arizona,
+  Nevada, North Carolina, Connecticut, Louisiana, Alaska, Massachusetts, New England (Vermont, New
+  Hampshire and Maine) and San Diego, Caltrans' district lists, and the National Park Service are
+  each fetched
   whole and contain no information about you; the
   cameras' own servers are then asked for the pictures and video of the cameras shown)
 
 For a road or bike trip you plan in the app, the trip's start and end points for each day are sent
 to OpenRouteService (openrouteservice.org) to find the route, and points along that route to
-Open-Meteo for the weather there. Trips are stored only on your phone.
+Open-Meteo for the weather there. For travel days in the next 3 days, points along the route are
+also sent to the National Weather Service to check for alerts. The same happens for the reminder
+the app shows on the morning of each travel day (which can be turned off). Trips are stored only on
+your phone.
 
 Webcams, AI summaries and road & bike trips can each be turned off in the app (Places → settings
 → Features & data); when off, they send nothing.
