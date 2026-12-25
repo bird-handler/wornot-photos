@@ -37,7 +37,7 @@ to these public weather services, the same way a web browser would:
   cameras' own servers are then asked for the pictures and video of the cameras shown)
 
 For a road or bike trip you plan in the app, the trip's start and end points for each day are sent
-to OpenRouteService (openrouteservice.org) to find the route, and points along that route to
+to OpenRouteService (HeiGIT, api.heigit.org) to find the route, and points along that route to
 Open-Meteo for the weather there. For travel days in the next 3 days, points along the route are
 also sent to the National Weather Service to check for alerts. The same happens for the reminder
 the app shows on the morning of each travel day (which can be turned off). Trips are stored only on
